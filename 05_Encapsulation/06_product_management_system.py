@@ -5,7 +5,6 @@ class Product:
         self. price = price
         self.stock = stock
 
-
     @property
     def price(self):
         return self.__price 
